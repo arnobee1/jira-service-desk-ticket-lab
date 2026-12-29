@@ -85,6 +85,33 @@ Remaining work:
 
 ## Evidence screenshots
 
+Click a link to view the original screenshot.
+
+| Step | Evidence |
+|---|---|
+| 1 | [Jira project welcome page](<Screenshot 2026-12-20 11.23.38 PM.png>) |
+| 2 | [Customer request portal](<Screenshot 2026-12-22 7.02.46 AM.png>) |
+| 3 | [Created ticket IT-1](<Screenshot 2026-12-22 7.15.03 AM.png>) |
+| 4 | [Ticket assigned to Arnold Boateng](<Screenshot 2026-12-22 7.44.08 AM.png>) |
+| 5 | [Saved internal triage note](<Screenshot 2026-12-22 8.09.39 AM.png>) |
+| 6 | [Customer clarification request](<Screenshot 2026-12-22 8.15.10 AM.png>) |
+| 7 | [Pending status and internal note](<Screenshot 2026-12-22 8.24.31 AM.png>) |
+| 8 | [Pending reason corrected to More info required](<Screenshot 2026-12-22 8.30.22 AM.png>) |
+| 9 | [Assessment resumed: In Progress](<Screenshot 2026-12-22 9.57.31 AM.png>) |
+| 10 | [Saved troubleshooting plan](<Screenshot 2026-12-22 10.08.09 AM.png>) |
+| 11 | [Jordan Lee test account present in AD](screenshot13.PNG) |
+| 12 | [Account username and password-change setting](screenshot15.PNG) |
+| 13 | [Password-reset dialog with masked fields](screenshot17.PNG) |
+| 14 | [Security log filtered to Event 4724](screenshot26.PNG) |
+| 15 | [Audit Success for target MYDOMAIN\jlee](screenshot27.PNG) |
+| 16 | [Saved Jira reset-verification note](<Screenshot 2026-12-29 7.03.05 AM.png>) |
+
+The Pending screenshot initially shows Awaiting approval. The following screenshot records its correction to More info required.
+
+Earlier notes describe the plan and status at that stage. The final Jira note records the later verified reset and remaining testing limitations.
+
+Passwords are excluded from the documentation.
+
 Screenshots will be added to this repository to document:
 
 - Jira request creation, assignment, and triage
